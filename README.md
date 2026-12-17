@@ -2,4 +2,5 @@
 
 Ecco una schermata dell'applicazione:
 
+![Screenshot app](immageBIGA.png)
 
